@@ -1,0 +1,256 @@
+.nota-container {
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+  background-color: #f5f5f5;
+}
+
+.nota-fiscal {
+  background: white;
+  width: 100%;
+  max-width: 600px;
+  padding: 2rem;
+  border: 1px solid #000;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.nota-header {
+  border: 1px solid #000;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.empresa-info h2 {
+  font-size: 1.2rem;
+  color: #0066cc;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+}
+
+.empresa-info p {
+  margin: 0.25rem 0;
+  font-size: 0.9rem;
+}
+
+.nota-tipo {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.nota-tipo h3 {
+  font-size: 1rem;
+  color: #0066cc;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+}
+
+.aviso-nfce {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.nota-itens {
+  margin-bottom: 1rem;
+}
+
+.tabela-itens {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.tabela-itens thead {
+  background-color: #f0f0f0;
+}
+
+.tabela-itens th,
+.tabela-itens td {
+  border: 1px solid #ddd;
+  padding: 0.5rem;
+  text-align: left;
+}
+
+.tabela-itens th {
+  font-weight: bold;
+}
+
+.nota-resumo {
+  margin-bottom: 1rem;
+  border: 1px solid #ddd;
+  padding: 1rem;
+}
+
+.resumo-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+.resumo-item:last-child {
+  border-bottom: none;
+}
+
+.resumo-item.destaque {
+  font-weight: bold;
+  background-color: #f9f9f9;
+  padding: 0.75rem;
+  margin: 0.5rem 0;
+}
+
+.nota-tributos {
+  margin-bottom: 1rem;
+  padding: 1rem;
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+}
+
+.nota-tributos h4 {
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.lei-tributos {
+  font-size: 0.85rem;
+  color: #666;
+  margin: 0.25rem 0;
+}
+
+.tributos-resumo {
+  margin-top: 0.5rem;
+}
+
+.tributos-resumo p {
+  margin: 0.25rem 0;
+  font-size: 0.9rem;
+}
+
+
+.nota-dados {
+  margin-bottom: 1rem;
+  padding: 1rem;
+  border: 1px solid #ddd;
+}
+
+.dados-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.via-consumidor {
+  text-align: center;
+  margin-top: 0.5rem;
+  font-weight: bold;
+}
+
+.nota-chave {
+  margin-bottom: 1rem;
+  padding: 1rem;
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+}
+
+.nota-chave p {
+  font-size: 0.85rem;
+  margin-bottom: 0.5rem;
+}
+
+.nota-chave a {
+  color: #0066cc;
+  text-decoration: none;
+}
+
+.chave-acesso {
+  margin-top: 0.5rem;
+}
+
+.chave-valor {
+  font-family: monospace;
+  font-size: 0.9rem;
+  letter-spacing: 0.1em;
+  margin-top: 0.5rem;
+  padding: 0.5rem;
+  background-color: white;
+  border: 1px solid #ddd;
+}
+
+.nota-consumidor {
+  margin-bottom: 1rem;
+  padding: 1rem;
+  border: 1px solid #ddd;
+}
+
+.nota-consumidor p {
+  margin: 0.5rem 0;
+}
+
+.nota-qrcode {
+  text-align: center;
+  margin-bottom: 1rem;
+  padding: 1rem;
+  border: 1px solid #ddd;
+}
+
+.qrcode-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 1rem;
+  padding: 1rem;
+  background-color: white;
+}
+
+.qrcode-container svg {
+  border: 2px solid #000;
+  padding: 0.5rem;
+}
+
+.nota-rodape {
+  margin-bottom: 1rem;
+  padding: 1rem;
+  border-top: 1px solid #ddd;
+  font-size: 0.9rem;
+}
+
+.nota-rodape p {
+  margin: 0.5rem 0;
+}
+
+.nota-acoes {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.btn-imprimir {
+  background-color: #0066cc;
+  color: white;
+  border: none;
+  padding: 0.75rem 2rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: background-color 0.3s;
+}
+
+.btn-imprimir:hover {
+  background-color: #0052a3;
+}
+
+@media print {
+  .nota-acoes {
+    display: none;
+  }
+
+  .nota-container {
+    padding: 0;
+  }
+
+  .nota-fiscal {
+    box-shadow: none;
+    border: none;
+  }
+}
+
